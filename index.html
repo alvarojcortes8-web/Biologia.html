@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salud y Enfermedad</title>
+  <style>
+    :root{
+      --bg:#0f172a;           /* slate-900 */
+      --panel:#111827;        /* gray-900 */
+      --text:#e5e7eb;         /* gray-200 */
+      --muted:#94a3b8;        /* slate-400 */
+      --accent:#22d3ee;       /* cyan-400 */
+      --accent-2:#34d399;     /* emerald-400 */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 80% -10%, rgba(34,211,238,.12), transparent 60%),
+                  radial-gradient(900px 500px at -10% 20%, rgba(52,211,153,.12), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    header{
+      max-width:1000px; margin:0 auto; padding:56px 20px 16px;
+      text-align:center;
+    }
+    header h1{font-size:clamp(1.8rem, 2.5vw + 1rem, 3rem); margin:0 0 10px}
+    header p{color:var(--muted); margin:0}
+    .container{max-width:1000px; margin:0 auto; padding:16px 20px 56px}
+    .grid{display:grid; gap:16px}
+    @media(min-width:820px){
+      .grid{grid-template-columns: 2fr 1fr}
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:18px; padding:20px; box-shadow:0 10px 30px rgba(0,0,0,.25);
+      backdrop-filter: blur(6px);
+    }
+    h2{font-size:1.3rem; margin:0 0 10px}
+    h3{font-size:1.05rem; margin:18px 0 6px}
+    ul{padding-left:18px}
+    .pill{display:inline-block; padding:.28rem .6rem; border-radius:999px; border:1px solid rgba(255,255,255,.15); color:var(--text); font-size:.8rem}
+    .accent{color:var(--accent)}
+    .accent2{color:var(--accent-2)}
+    .note{font-size:.92rem; color:var(--muted)}
+    .kbd{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; background:rgba(0,0,0,.3); padding:.2rem .45rem; border-radius:8px; border:1px solid rgba(255,255,255,.08)}
+    .footer{max-width:1000px; margin:12px auto 40px; padding:0 20px; color:var(--muted); text-align:center}
+    .list-check li{margin:.4rem 0}
+    .list-check li::marker{content:"✔ "; color:var(--accent-2)}
+    .warning{border-left:4px solid #f59e0b; padding:10px 14px; background:rgba(245, 158, 11, .08); border-radius:12px}
+    a{color:var(--accent)}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="pill">Guía básica</span>
+    <h1>Salud y enfermedad: conceptos clave para la vida diaria</h1>
+    <p>Una mirada sencilla y práctica sobre qué es la salud, cómo prevenir enfermedades y cuándo consultar.</p>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <h2 class="accent">¿Qué entendemos por <strong>salud</strong>?</h2>
+        <p>La salud no es solo ausencia de enfermedad: es un estado de <strong>bienestar físico, mental y social</strong>. Incluye poder realizar actividades cotidianas, mantener vínculos sanos y sentir propósito.</p>
+        
+        <h3>Determinantes de la salud</h3>
+        <ul>
+          <li>Hábitos: alimentación, actividad física, sueño, consumo de sustancias.</li>
+          <li>Ambiente: agua segura, vivienda, trabajo, aire y espacios verdes.</li>
+          <li>Redes y recursos: afectos, educación, acceso a servicios de salud.</li>
+        </ul>
+
+        <h3>Prevención en tres niveles</h3>
+        <ul>
+          <li><strong>Primaria</strong>: evita que aparezca la enfermedad (vacunas, cinturón de seguridad, ejercicio).</li>
+          <li><strong>Secundaria</strong>: detecta a tiempo (controles, tamizajes, chequeos).</li>
+          <li><strong>Terciaria</strong>: reduce complicaciones y discapacidad (tratamiento y rehabilitación).</li>
+        </ul>
+
+        <h3>Hábitos protectores</h3>
+        <ul class="list-check">
+          <li>Alimentación variada con frutas, verduras, legumbres y agua.</li>
+          <li>Al menos 150 minutos semanales de actividad física moderada.</li>
+          <li>Higiene del sueño: horarios regulares y pantallas fuera del dormitorio.</li>
+          <li>No fumar; alcohol con moderación o evitarlo.</li>
+          <li>Vínculos y ocio: tiempo con personas queridas y actividades placenteras.</li>
+        </ul>
+      </article>
+
+      <aside class="card">
+        <h2 class="accent2">Señales de alarma</h2>
+        <p class="note">Ante las siguientes situaciones, no demores la consulta:</p>
+        <ul>
+          <li>Dolor intenso y persistente, dificultad para respirar, dolor de pecho.</li>
+          <li>Fiebre alta que no cede, rigidez de nuca, convulsiones.</li>
+          <li>Debilidad repentina en cara/brazo/pierna, dificultad para hablar.</li>
+          <li>Heridas profundas, sangrado abundante o golpes en la cabeza.</li>
+          <li>Ideación suicida o riesgo de autolesión.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="grid" style="margin-top:16px">
+      <article class="card">
+        <h2>¿Qué es la <strong>enfermedad</strong>?</h2>
+        <p>Es la alteración del organismo que afecta el funcionamiento y el bienestar. Puede ser <em>aguda</em> (inicio brusco y corta duración) o <em>crónica</em> (prolongada, a veces de por vida). Muchas condiciones crónicas se controlan con cambios de hábitos y tratamientos.</p>
+
+        <h3>Factores de riesgo frecuentes</h3>
+        <ul>
+          <li>Hipertensión, colesterol y glucosa elevados.</li>
+          <li>Sobrepeso y obesidad.</li>
+          <li>Inactividad física, tabaquismo y consumo nocivo de alcohol.</li>
+          <li>Estrés sostenido y falta de sueño.</li>
+        </ul>
+
+        <h3>Salud mental</h3>
+        <p>El bienestar emocional es parte de la salud. Pide ayuda si hay <strong>tristeza persistente</strong>, ansiedad que limita, ataques de pánico, insomnio prolongado o cambios bruscos en apetito y ánimo.</p>
+
+        <div class="warning">
+          <strong>Importante:</strong> La información de esta página es educativa. No reemplaza la consulta médica profesional.
+        </div>
+      </article>
+
+      <aside class="card">
+        <h2>Autocuidado inteligente</h2>
+        <ul class="list-check">
+          <li>Mantén al día vacunas y controles periódicos.</li>
+          <li>Lava manos, ventila ambientes y usa protector solar.</li>
+          <li>Planifica comidas y movimiento a lo largo de la semana.</li>
+          <li>Gestiona el estrés con respiración, pausas activas y límites saludables.</li>
+          <li>Construye un plan personal de salud con metas pequeñas y medibles.</li>
+        </ul>
+        <h3>Cuándo pedir turno</h3>
+        <p>Si tienes síntomas nuevos que duran más de unos días, si una condición crónica cambia, o si necesitas orientación sobre hábitos y medicación.</p>
+      </aside>
+    </section>
+
+    <section class="card" style="margin-top:16px">
+      <h2>Pequeño glosario</h2>
+      <ul>
+        <li><strong>Prevención</strong>: acciones para evitar o reducir enfermedades.</li>
+        <li><strong>Factor de riesgo</strong>: característica que aumenta la probabilidad de enfermar.</li>
+        <li><strong>Promoción de la salud</strong>: creación de condiciones que facilitan elegir conductas saludables.</li>
+      </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
